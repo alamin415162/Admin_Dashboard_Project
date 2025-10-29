@@ -1,3 +1,8 @@
+:root{
+    --bg-color: rgb(222, 215, 215);
+}
+
+
 * {
     margin: 0;
     padding: 0;
@@ -102,20 +107,18 @@
 }
 
 .everything div:nth-child(3){
-    background-color: rgb(243,243,243);
+    
 }
 
 
 #lastbox{
     display: grid;
     grid-template-columns: 3fr 1fr;
-    background-color: rgb(244, 244, 244);
+    background-color: var(--bg-color);
 }
 
 
-.lastBox{
-     
-}
+
 
 #projects{
     display: grid;
@@ -142,7 +145,85 @@
     border: 1px solid black;
 
 }
-#firstdiv{
-    border: 1px solid  black;
+
+#generals{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
 }
 
+.first{
+    background-color: rgb(213, 206, 194);
+    margin: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+
+.first .para, .headings{
+    padding-left: 30px;
+    letter-spacing: 1px;
+    line-height: 1.2em;
+    text-align: center;
+    
+}
+
+
+
+
+.first div{
+    background-color: rgb(255, 255, 255);
+    border: none;
+    padding-bottom: 35px;
+    
+    
+}
+
+
+.lastheading{
+    padding-left: 10px;
+    background-color: var(--bg-color);
+    font-size: 20px;
+    padding-bottom: 10px;
+
+}
+
+.headings{
+    font-size: 15px;
+    padding-bottom: 5px;
+}
+
+.second{
+    background-color: rgb(249, 252, 251);
+    width: 90%;
+    height: 230px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding-left: 100px;
+}
+
+.second p{
+    color: rgb(59, 51, 51);
+    padding-bottom: 10px;
+
+}
+
+.second > a{
+    text-decoration: none;
+    color: black;
+}
+
+.second a:nth-child(1){
+    padding-top: 5px;
+}
+
+.trending{
+    background-color: var(--bg-color);
+    width: 90%;
+    padding: 10px;
+    font-size: 20px;
+}
