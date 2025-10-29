@@ -24,7 +24,7 @@
 .sidebar{
     display: grid;
     grid-template-rows: repeat(10, 2em);
-    background-color: rgb(111, 232, 210);
+    background-color: rgb(34, 138, 144);
     height: 100vh;
     padding-left: 2em;
 }
@@ -34,6 +34,10 @@
     grid-template-rows: repeat(9, 1fr);
 }
 
+.sidebarLinks > p > a{
+    color: white;
+    font-size: 20px;
+}
 .links{
     
     padding: 5px;
@@ -141,24 +145,34 @@
    
 }
 .project{
-    background-color: rgb(188, 210, 203);
-    border: 1px solid black;
+    background-color: rgb(246, 251, 249);
+    border: 1px solid rgb(41, 35, 35);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding-left: 10px;
 
 }
 
-#generals{
+
+
+.project h5{
+    padding-top: 30px;
+}
+
+#generals {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-evenly;
 }
 
-.first{
+.first{ 
     background-color: rgb(213, 206, 194);
     margin: 1em;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    
     
 }
 
@@ -177,11 +191,19 @@
 .first div{
     background-color: rgb(255, 255, 255);
     border: none;
-    padding-bottom: 35px;
-    
-    
+    padding-bottom: 35px; 
+   
 }
 
+#firstdiv{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+#policy{
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
 
 .lastheading{
     padding-left: 10px;
@@ -204,6 +226,7 @@
     display: flex;
     flex-direction: column;
     padding-left: 100px;
+    border-radius: 5px;
 }
 
 .second p{
